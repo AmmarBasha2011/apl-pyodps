@@ -1,20 +1,20 @@
 {
-  "name": "pyodps",
-  "package": "pyodps",
-  "version": "1.0.0",
-  "title": "مكتبة pyodps — مكتبة benchmarks للغة APL للغة APL",
-  "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
-  "entry": "pyodps_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyodps"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyodps"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyodps"
+ "name": "pyodps",
+ "package": "pyodps",
+ "version": "1.0.0",
+ "title": "مكتبة pyodps للغة APL",
+ "description": "مكتبة benchmarks للغة APL. كلمات عربية للغة APL تلف حزمة benchmarks.",
+ "entry": "pyodps_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyodps"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyodps"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyodps"
 }
